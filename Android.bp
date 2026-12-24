@@ -4776,8 +4776,4 @@ install_symlink {
     symlink_target: "/vendor/lib64/egl/libGLES_mali.so",
 }
 
-cc_library_shared {
-    name: "librecordalive",
-    compile_multilib: "32",
-    soc_specific: true,
-}
+
