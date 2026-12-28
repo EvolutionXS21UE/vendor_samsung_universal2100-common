@@ -177,7 +177,6 @@ PRODUCT_PACKAGES += \
     libsensorlistener \
     libshctrl \
     libskeymaster4device \
-    libsn100u_fw \
     libteecl \
     libtoco_graphgen_export \
     libuniapi \

@@ -3821,24 +3821,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsn100u_fw",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libsn100u_fw.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libteecl",
     owner: "samsung",
     strip: {
@@ -4776,4 +4758,9 @@ install_symlink {
     symlink_target: "/vendor/lib64/egl/libGLES_mali.so",
 }
 
-
+filegroup {
+    name: "sn100u_fw_default",
+    srcs: [
+        "proprietary/vendor/lib64/libsn100u_fw.so",
+    ],
+}
